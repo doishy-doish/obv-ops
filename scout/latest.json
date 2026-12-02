@@ -1,29 +1,49 @@
 {
- "ran_at": "2026-11-30T19:06:38.563Z",
+ "ran_at": "2026-12-02T02:19:42.870Z",
  "fits": [
   {
    "src": "hn-hiring",
-   "author": "saleh_mobashar",
-   "text": "Hey! I m based in Pakistan and have over 4 years of freelance full-stack experience (alongside technical writing and automation work). I know that there are no full-stack openings currently, but I d love to be considered for any future roles. My email: salehmubashar@gmail.com Thanks!"
+   "author": "sato123123",
+   "text": "AUREVIA | finding resident |US, Canada , Europe| Remote: Yes |No Technologies \nI am building a AI consulting company-AURAVIA. Many AI developers and investors has been ready. Now I am exploring stackeholders who are non-technical and can maintain and keep our company.\nWhat We’re Looking For A depend"
   },
   {
    "src": "hn-hiring",
-   "author": "noordragon2004",
-   "text": "SEEKING FREELANCE - Egypt (UTC+2, full EU UK overlap) - Remote Senior Full-Stack   Creative Frontend Engineer (4+ yrs). I architect high-concurrency Next.js TypeScript and Node NestJS systems, Shopify Storefront Fulfillment workflows, MCP AI pipelines, and 60fps WebGL Three.js GSAP interfaces. Recen"
+   "author": "theveer19",
+   "text": "Location: Gwalior, India\nRemote: Yes\nWilling to relocate: No\nTechnologies: Next.js, React, React Native, TypeScript, Node,\nSupabase PostgreSQL, WordPress, OpenAI API integrations\nRésumé Portfolio: [link 1] · [link 2]\nEmail: sales@onetdigitalsolution.com Full-stack product engineer available for remo"
   },
   {
    "src": "hn-hiring",
-   "author": "dejayy",
-   "text": "Collabify | Senior Full-Stack Engineer (backend-heavy) | REMOTE (worldwide) | Contract, 4–5 months | $3,000–4,000 month I m looking to hire our first engineer to own architecture and build product first version. Stack: TypeScript, React Next.js, Node.js and PostgreSQL. The core challenges: tenant is"
+   "author": "jadowdl",
+   "text": "Prophet Town LLC | Various Software Engineering Roles | US – Remote and Hybrid | English fluency required | Full-time | $140K-$264K annual total comp (multiple) We are a people-first, boutique tech agency creating on-demand teams and software solutions for long-standing clients. These clients trust "
   },
   {
    "src": "hn-hiring",
-   "author": "mustafadalga",
-   "text": "Location: Estonia Remote:Yes Willing to relocate: No Technologies: React.js,Vue.js, Next.js,Nuxt.js ,TypeScript, SCSS, CSS3, Tailwind CSS, Redux, Zustand Part-time Freelance: Yes Linkedin:  https:  www.linkedin.com in mustafadalga   Contact info: mustafadalga \\[at\\] gmail \\[dot\\] com Front-end engin"
+   "author": "jandekkers",
+   "text": "Location: Huntington Beach, CA, USA\nRemote: Yes\nWilling to relocate: No\nTechnologies: C# .NET, TypeScript, React, PostgreSQL, Linux, AI-assisted development (Claude Code and similar)\nRésumé CV:  https:  aiwebcenter.com about resume  \nEmail: hello@aiwebcenter.com Fractional CTO and contract work: web"
+  },
+  {
+   "src": "hn-hiring",
+   "author": "grbtm",
+   "text": "SEEKING WORK | Remote | Atlantic Canada (UTC-4)\nWilling to relocate: No Technologies: Python, Rust, SQL, PyTorch, Anthropic OpenAI APIs, MCP, open-weight LLMs, Postgres, Kafka, Spark, Databricks, Airflow, Prefect, FastAPI, Docker, Kubernetes, Terraform, Pulumi, Azure, GCP Résumé CV: linkedin.com in "
+  },
+  {
+   "src": "hn-hiring",
+   "author": "Jasber",
+   "text": "Location: Moline, IL Remote: Yes Willing to relocate: No Technologies: Agents, RAG, Knowledge Graphs, LLMs, TypeScript, React Résumé CV:  https:  bradjasper.com   Email: brad@bradjasper.com -- I ve spent two decades building successful products, using many different stacks. (LAMP, Ruby on Rails, Dja"
+  },
+  {
+   "src": "hn-hiring",
+   "author": "kwithe",
+   "text": "Location: (+3) But Worldwide — open to working with companies and clients in any country.\nRemote: Yes\nAvailability: Full-time, part-time, freelance, contract, long-term collaboration. Technologies: React, JavaScript, Vite, Node.js, REST APIs, Claude API, OpenAI, Redis, Vercel, GitHub, MapLibre, AI i"
+  },
+  {
+   "src": "hn-hiring",
+   "author": "crazygay",
+   "text": "*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers   Business Development Specialists | Remote (US)* Thinkwell ( https:  thinkwell-ai.online ) is an early-stage AI consulting and IT services company working on Generative AI, LLMs, autonomous agents, intelligent automation, and custom software"
   }
  ],
  "notes": [
-  "hn-hiring story 50338728: 100 comments scanned",
+  "hn-hiring story 50716606: 100 comments scanned",
   "truelancer: 0 titles, 0 keyword hits",
   "left-pad-rs: 11 downloads",
   "q-promise-rs: 11 downloads",
