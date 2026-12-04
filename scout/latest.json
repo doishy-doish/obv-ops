@@ -1,6 +1,11 @@
 {
- "ran_at": "2026-12-03T07:11:46.808Z",
+ "ran_at": "2026-12-04T09:39:59.651Z",
  "fits": [
+  {
+   "src": "hn-hiring",
+   "author": "B1aZer",
+   "text": "StaysUp | AI Engineer   Founding Engineer | REMOTE (2h CET overlap) | Full-time Contract We build AgentBus: a distributed runtime for agents. We re early and small, so you ll work across the whole product. Source on GitHub:  https:  github.com staysup agentbus  We re looking for: - Strong fundamenta"
+  },
   {
    "src": "hn-hiring",
    "author": "alexmandel81490",
@@ -10,16 +15,6 @@
    "src": "hn-hiring",
    "author": "chiefspringy",
    "text": "Springshare | AI ML Developer | Full-time Contract | Remote Springshare develops SaaS tools for libraries and educational institutions. We have over 7,500 institutions worldwide as customers. We re looking to add an AI ML Developer to the tech team, to help us add AI (and related) functionality to o"
-  },
-  {
-   "src": "hn-hiring",
-   "author": "dimarco",
-   "text": "Buildforce | Austin, TX | Full Time |  https:  www.buildforce.com  Buildforce is a marketplace for commercial tradespeople (e.g. electricians) and commercial subcontractors. We recently raised a Series A, and we re looking to add a Product Software Engineer to our Product   Engineering team of 6 in "
-  },
-  {
-   "src": "hn-hiring",
-   "author": "kitangelscott",
-   "text": "Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days week | London (Southwark), in person preferred | REMOTE (UK) considered |  https:  www.immersivegamebox.com  Immersive Gamebox is a location-based entertainment company (35+ venues; partners including Netflix, Sony and Paramount)."
   }
  ],
  "notes": [
