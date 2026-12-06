@@ -1,6 +1,11 @@
 {
- "ran_at": "2026-12-05T23:59:57.194Z",
+ "ran_at": "2026-12-06T15:37:31.110Z",
  "fits": [
+  {
+   "src": "hn-hiring",
+   "author": "AkademeiaTech",
+   "text": "Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs week We build Akademeia Boardroom, governance software for nonprofit boards and the foundations that fund them. We have a working React TypeScript prototype"
+  },
   {
    "src": "hn-hiring",
    "author": "B1aZer",
