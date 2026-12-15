@@ -1,6 +1,11 @@
 {
- "ran_at": "2026-12-13T21:29:12.900Z",
+ "ran_at": "2026-12-15T01:33:56.443Z",
  "fits": [
+  {
+   "src": "hn-hiring",
+   "author": "halfradaition",
+   "text": "half radiation llc | offensive security   red team engineer (full-time or fractional) | REMOTE (global) we build automated b2b financial data terminals and high-throughput webhook infrastructure. we operate as an ai-native engineering team - coding agents write most of our boilerplate, so we ship fa"
+  },
   {
    "src": "hn-hiring",
    "author": "chiragdeshpande",
@@ -25,11 +30,6 @@
    "src": "hn-hiring",
    "author": "yousefelkon",
    "text": "Hi James, I came across your Hacker News post and was particularly interested in your vision of finding an engineer who can take ownership of a product from end to end. I’m Youssef, a Software Engineer currently working at CalibtOS, a German software development and consulting company. My experience"
-  },
-  {
-   "src": "hn-hiring",
-   "author": "AkademeiaTech",
-   "text": "Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs week We build Akademeia Boardroom, governance software for nonprofit boards and the foundations that fund them. We have a working React TypeScript prototype"
   }
  ],
  "notes": [
