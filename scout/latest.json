@@ -1,39 +1,24 @@
 {
- "ran_at": "2026-12-31T23:33:34.043Z",
+ "ran_at": "2027-01-01T14:54:53.784Z",
  "fits": [
   {
    "src": "hn-hiring",
-   "author": "halfradaition",
-   "text": "half radiation llc | offensive security   red team engineer (full-time or fractional) | REMOTE (global) we build automated b2b financial data terminals and high-throughput webhook infrastructure. we operate as an ai-native engineering team - coding agents write most of our boilerplate, so we ship fa"
+   "author": "mmillis1",
+   "text": "SEEKING WORK | North America Time zones - Remote | PHP JS Full Stack Dev\nPart-Time: ~25 Hours per week Technologies: Full Stack PHP - Laravel, Vue, Inertia, MySQL, Typescript, Tailwind I am interested in freelance or part-time projects of varying sizes so long as they are in a language framework tha"
   },
   {
    "src": "hn-hiring",
-   "author": "chiragdeshpande",
-   "text": "APPLICATIONS CLOSED Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent |  https:  stradem.com  Stradem is an early-stage startup building Digital Twins, a platform that helps enterprise grow"
+   "author": "mwcampbell",
+   "text": "Pneuma Solutions | Full-Stack Desktop Application Developer | Remote I m the technical cofounder of Pneuma Solutions ( https:  pneumasolutions.com  ), a bootstrapped company developing accessibility tools primarily for blind people. We re seeking a full-stack application developer for a desktop appl"
   },
   {
    "src": "hn-hiring",
-   "author": "janik_sauerbier",
-   "text": "Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) | REMOTE (US or anywhere) | Full-time and part-time | $76k-98k   $22-27 h   $38-54 h Taskdesk is an open-source (MIT) app that runs software agents on your own server from start to finish,"
-  },
-  {
-   "src": "hn-hiring",
-   "author": "mltbconsulting",
-   "text": "MLT Business Consulting | Commission-only Closer   Setter | REMOTE (worldwide) | Commission only, 40% per sale We re a small consulting firm based in Rome, Italy, selling personalized action plans for entrepreneurs (strategy, digitalization, process optimization, AI automation, client acquisition). "
-  },
-  {
-   "src": "hn-hiring",
-   "author": "paulcollins484",
-   "text": "Location: Abuja, Nigeria (UTC+1)\nRemote: Yes\nWilling to relocate: Yes, abroad\nTechnologies: React Native, Expo, EAS, TypeScript, React, Next.js (App Router), Tailwind, TanStack Query, Zod, Supabase, PostgreSQL, Firebase, Socket.IO, Paystack, Vitest, Sentry\nRésumé CV: on request (email below)\nEmail: "
-  },
-  {
-   "src": "hn-hiring",
-   "author": "yousefelkon",
-   "text": "Hi James, I came across your Hacker News post and was particularly interested in your vision of finding an engineer who can take ownership of a product from end to end. I’m Youssef, a Software Engineer currently working at CalibtOS, a German software development and consulting company. My experience"
+   "author": "global_uscis",
+   "text": "US Citizenship and Immigration Services (Contractor) | Full Stack Engineers | $100k - 180k, benefits | Full-Time | Remote | US ONLY\nUS Citizenship and the ability to pass a government clearance (Public Trust) IS REQUIRED We re a team in the US Government responsible for digitizing and enhancing all "
   }
  ],
  "notes": [
-  "hn-hiring story 50716606: 100 comments scanned",
+  "hn-hiring story 34219335: 100 comments scanned",
   "truelancer: 0 titles, 0 keyword hits",
   "left-pad-rs: 11 downloads",
   "q-promise-rs: 11 downloads",
